@@ -23,7 +23,6 @@ final class DesktopTidyUITests: XCTestCase {
             app.terminate()
             startMeasuring()
             app.launch()
-            stopMeasuring()
         }
     }
 }

@@ -12,10 +12,10 @@ DesktopTidy は、デスクトップ上のファイルやフォルダのアイ�
 
 配布版はアドホック署名を使用しており、Apple の公証を受けていません。初回に macOS が開くのを止めた場合は、配布元と下記のチェックサムを確認したうえで、[Apple の「Macでアプリを安全に開く」](https://support.apple.com/ja-jp/102445)を参照してください。
 
-チェックサムを照合するには、同じリリースから `.zip.sha256` もダウンロードし、ZIP と同じフォルダで次を実行します。この例のファイル名は v1.0.1 用です。
+チェックサムを照合するには、同じリリースから `.zip.sha256` もダウンロードし、ZIP と同じフォルダで次を実行します。この例のファイル名は v1.0.2 用です。
 
 ```sh
-shasum -a 256 -c DesktopTidy-1.0.1-macOS-universal.zip.sha256
+shasum -a 256 -c DesktopTidy-1.0.2-macOS-universal.zip.sha256
 ```
 
 ## 使い方
