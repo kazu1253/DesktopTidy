@@ -15,8 +15,15 @@ final class DesktopTidyUITests: XCTestCase {
 
     @MainActor
     func testLaunchPerformance() {
-        measure(metrics: [XCTApplicationLaunchMetric()]) {
-            XCUIApplication().launch()
+        let app = XCUIApplication()
+        let options = XCTMeasureOptions()
+        options.invocationOptions = [.manuallyStart]
+
+        measure(metrics: [XCTClockMetric()], options: options) {
+            app.terminate()
+            startMeasuring()
+            app.launch()
+            stopMeasuring()
         }
     }
 }
